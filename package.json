@@ -8,7 +8,8 @@
     "install-deps": "npm install"
   },
   "dependencies": {
-    "pdf-lib": "^1.17.1",
-    "fs": "^0.0.1-security"
+    "fs": "^0.0.1-security",
+    "jimp": "^0.22.12",
+    "pdf-lib": "^1.17.1"
   }
 }
