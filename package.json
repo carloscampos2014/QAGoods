@@ -1,0 +1,14 @@
+{
+  "name": "livro-colorir-qagoods",
+  "version": "1.0.0",
+  "description": "Gerador de livro de colorir em PDF",
+  "main": "criar-livro.js",
+  "scripts": {
+    "start": "node criar-livro.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "fs": "^0.0.1-security"
+  }
+}
